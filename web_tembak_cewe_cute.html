@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Kamu 💗</title>
+  <style>
+    body {
+      background: #ffeaf4;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #444;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      max-width: 420px;
+      margin: auto;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #ff5fa2;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+      position: relative;
+      transition: 0.3s;
+    }
+    .yes {
+      background: #ff5fa2;
+      color: white;
+    }
+    .no {
+      background: #ffd1e6;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hai Elsa 💕</h1>
+    <p>Elsa beb, aku mau jujur sesuatu yang udah lama aku tahan...</p>
+    <p><strong>aku suka kamu, Elsa beb...</strong> dan aku pengen kita nggak cuma deket doang. ✨</p>
+    <p style="font-size:15px; color:#ff5fa2; margin-top:15px;">Elsa beb, kamu tau nggak? Kamu itu kayak matahari kecil di hidup aku. Hadir kamu aja udah cukup buat bikin hari aku lebih lembut dan rasanya lebih berarti. Setiap kali kita ngobrol, aku selalu ngerasa tenang—kayak semua hal berat tiba‑tiba jadi ringan.🥺💗</p>
+
+<h2>Kamu mau nggak jadi pacar aku? 🥺💗</h2>
+
+    <button class="yes" id="yesBtn">Mau 💕</button>
+    <button class="no" id="noBtn">Nggak dulu...</button>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.floor(Math.random() * 200) - 100;
+      const y = Math.floor(Math.random() * 200) - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  // Efek tombol YES membesar
+    const yesBtn = document.getElementById('yesBtn');
+    let sizeIncrease = 1;
+    yesBtn.addEventListener('click', () => {
+      sizeIncrease += 0.2;
+      yesBtn.style.transform = `scale(${sizeIncrease})`;
+
+      // Setelah cukup besar, tampilkan halaman cinta
+      if (sizeIncrease > 1.8) {
+        alert('Elsa beb, makasih udah milih aku 💗');
+        window.location.href = 'https://example.com/halaman-spesial'; // bisa diganti link kamu sendiri
+      }
+    });
+
+    // Efek glitter
+    function createGlitter() {
+      const glitter = document.createElement('div');
+      glitter.innerHTML = '✨';
+      glitter.style.position = 'fixed';
+      glitter.style.left = Math.random() * window.innerWidth + 'px';
+      glitter.style.top = Math.random() * window.innerHeight + 'px';
+      glitter.style.fontSize = '18px';
+      glitter.style.opacity = 0.8;
+      glitter.style.animation = 'fadeGlitter 2s linear forwards';
+      document.body.appendChild(glitter);
+
+      setTimeout(() => glitter.remove(), 2000);
+    }
+    setInterval(createGlitter, 700);
+
+    </script>
+
+  <style>
+    @keyframes fadeGlitter {
+      0% {opacity: 1; transform: scale(1);}
+      100% {opacity: 0; transform: scale(1.5);}
+    }
+  </style>
+  <!-- Animasi Hati -->
+  <style>
+    .heart {
+      position: fixed;
+      top: 100%;
+      font-size: 20px;
+      animation: floatUp 4s linear infinite;
+      color: #ff5fa2;
+      opacity: 0.8;
+    }
+    @keyframes floatUp {
+      0% {transform: translateY(0) scale(1); opacity: 1;}
+      100% {transform: translateY(-800px) scale(1.8); opacity: 0;}
+    }
+  </style>
+
+  <script>
+    // Efek hati jatuh
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.animationDuration = (3 + Math.random() * 2) + 's';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+
+  <!-- Musik Latar -->
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7f5e4f9c8a.mp3?filename=romantic-soft-piano-140100.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Kalimat Manis Tambahan -->
+  <p style="margin-top:20px; font-size:14px; color:#ff7bab;">Elsa beb, kalau kamu baca ini sambil senyum… itu berarti semua usaha aku buat bikin kamu bahagia nggak sia-sia. Kamu itu alasan kenapa aku pengen jadi versi terbaik dari diri aku. 💗</p>
+
+</body>
+</html>

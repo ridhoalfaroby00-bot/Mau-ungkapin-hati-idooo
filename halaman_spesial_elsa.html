@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halaman Spesial Untuk Elsa 💗</title>
+  <style>
+    body {
+      background: linear-gradient(#ffb6d9, #ffd9ec);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #5a4a4a;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 25px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    }
+    h1 {
+      color: #ff5fa2;
+    }
+    .heartRain {
+      position: fixed;
+      top: 100%;
+      font-size: 25px;
+      animation: fall 4s linear infinite;
+      opacity: 0.85;
+    }
+    @keyframes fall {
+      0% {transform: translateY(0); opacity: 1;}
+      100% {transform: translateY(-900px); opacity: 0;}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hai Elsa Beb 💕</h1>
+    <p>Aku cuma mau bilang kalau aku bener-bener seneng banget kamu milih aku tadi. Rasanya tuh kayak dunia langsung jadi lebih manis dari biasanya.</p>
+
+    <p>Kamu itu spesial, Elsa. Cara kamu ketawa, cara kamu cerita, bahkan cara kamu ngambek pun bikin aku makin suka setiap harinya. Aku bersyukur banget punya kamu di hidup aku.</p>
+
+    <p style="font-weight:bold; color:#ff5fa2; font-size:18px; margin-top:20px;">Mulai hari ini… kamu resmi jadi seseorang yang bakal aku jaga baik-baik. 💗</p>
+
+    <p>Terima kasih udah nerima aku, beb. Semoga hari-hari kita ke depan penuh ketawa, cerita manis, dan hal-hal kecil yang bikin kita makin dekat.</p>
+  </div>
+
+  <script>
+    // Hati berjatuhan
+    function heartRain() {
+      const heart = document.createElement('div');
+      heart.className = 'heartRain';
+      heart.innerHTML = '💗';
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.animationDuration = (3 + Math.random() * 2) + 's';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(heartRain, 400);
+  </script>
+
+</body>
+</html>

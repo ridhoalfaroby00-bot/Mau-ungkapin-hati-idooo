@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Kamu 💗</title>
+  <style>
+    body {
+      background: #ffeaf4;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+      color: #444;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      max-width: 420px;
+      margin: auto;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #ff5fa2;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+      position: relative;
+      transition: 0.3s;
+    }
+    .yes {
+      background: #ff5fa2;
+      color: white;
+    }
+    .no {
+      background: #ffd1e6;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hai Kamu 💕</h1>
+    <p>Aku mau jujur sesuatu yang udah lama aku tahan...</p>
+    <p><strong>aku suka kamu...</strong> dan aku pengen kita nggak cuma deket doang. ✨</p>
+    <h2>Kamu mau nggak jadi pacar aku? 🥺💗</h2>
+
+    <button class="yes" onclick="alert('Yay! Mulai hari ini kamu resmi jadi yang spesial buat aku 💗😁')">Mau 💕</button>
+    <button class="no" id="noBtn">Nggak dulu...</button>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.floor(Math.random() * 200) - 100;
+      const y = Math.floor(Math.random() * 200) - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+  </script>
+</body>
+</html>
